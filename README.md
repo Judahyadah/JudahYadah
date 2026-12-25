@@ -14,7 +14,7 @@ Most of my client code is private, so here are the live sites:
 - **Scienza Healthcare:** Thinkific and PayPal integrated into WordPress, processing real payments. https://scienzahealthcare.ca/
 - **Cleanmira Global:** a responsive site with lead-generation forms for a UK admissions consultancy. https://cleanmiraglobal.com/
 - **His Influence Church:** co-built and maintained, with regular content updates. https://www.hisinfluencechurch.org/
-- **WYMNET:** company site and online course setup. wymnet.org
+- **WYMNET:** company site and online course setup. https://wymnet.org
 
 ## Public code
 - [nasa-project](https://github.com/Judahyadah/nasa-project): habitable planets explorer using Kepler data
