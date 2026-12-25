@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Praise Michael 👋
 
-<!--
-**Judahyadah/JudahYadah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front end and back end web developer based in Abuja, Nigeria. I've shipped 7+ live websites and web apps for churches, schools, healthcare, and consultancies.
 
-Here are some ideas to get you started:
+## What I ship with
+- **Front end:** HTML, CSS, JavaScript, TypeScript, React, Next.js
+- **Back end:** Node.js, PHP and Laravel
+- **Databases:** MySQL, PostgreSQL
+- **Tools:** Git, Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Live work
+Most of my client code is private, so here are the live sites:
+- **Hostel Connect:** a three-sided housing platform for students, agents, and landlords, with paid inspection bookings and room listings. [link]
+- **Scienza Healthcare:** Thinkific and PayPal integrated into WordPress, processing real payments. [link]
+- **Cleanmira Global:** a responsive site with lead-generation forms for a UK admissions consultancy. [link]
+- **His Influence Church:** co-built and maintained, with regular content updates. [link]
+- **WYMNET:** company site and online course setup. [link]
+
+## Public code
+- [nasa-project](https://github.com/Judahyadah/nasa-project): habitable planets explorer using Kepler data
+- [Laravel-ecommerce](https://github.com/Judahyadah/Laravel-ecommerce): Laravel e-commerce build
+- [my-express-journee](https://github.com/Judahyadah/my-express-journee): my Node and Express learning notes
+
+## Currently
+Learning Python and exploring AI-assisted development and MCP.
+
+📫 praisemichaelcdr@gmail.com
